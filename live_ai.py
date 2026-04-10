@@ -5,7 +5,7 @@ import numpy as np
 # ==========================
 # CONFIG
 # ==========================
-TRAINING_FILE = "training.txt"         # your main text file
+TRAINING_FILE = "training.txt"  
 CONVERSATION_FILE = "conversation.txt" # saved learned words
 EMBEDDING_DIM = 5
 LEARNING_RATE = 0.05
